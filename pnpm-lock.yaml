@@ -494,6 +494,37 @@ importers:
         specifier: ^8.1.4
         version: 8.1.4
 
+  packages/@n8n/ai-node-sdk:
+    dependencies:
+      '@n8n/ai-utilities':
+        specifier: workspace:*
+        version: link:../ai-utilities
+    devDependencies:
+      '@langchain/core':
+        specifier: 'catalog:'
+        version: 1.1.8(@opentelemetry/api@1.9.0)(@opentelemetry/exporter-trace-otlp-proto@0.204.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.5.0(@opentelemetry/api@1.9.0))(openai@6.19.0(ws@8.18.3(bufferutil@4.0.9)(utf-8-validate@5.0.10))(zod@3.25.67))
+      '@n8n/typescript-config':
+        specifier: workspace:*
+        version: link:../typescript-config
+      '@types/json-schema':
+        specifier: ^7.0.15
+        version: 7.0.15
+      axios:
+        specifier: 1.13.5
+        version: 1.13.5
+      langchain:
+        specifier: 'catalog:'
+        version: 1.2.3(@langchain/core@1.1.8(@opentelemetry/api@1.9.0)(@opentelemetry/exporter-trace-otlp-proto@0.204.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.5.0(@opentelemetry/api@1.9.0))(openai@6.19.0(ws@8.18.3(bufferutil@4.0.9)(utf-8-validate@5.0.10))(zod@3.25.67)))(@opentelemetry/api@1.9.0)(@opentelemetry/exporter-trace-otlp-proto@0.204.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.5.0(@opentelemetry/api@1.9.0))(openai@6.19.0(ws@8.18.3(bufferutil@4.0.9)(utf-8-validate@5.0.10))(zod@3.25.67))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(zod-to-json-schema@3.25.1(zod@3.25.67))
+      n8n-workflow:
+        specifier: workspace:*
+        version: link:../../workflow
+      tsx:
+        specifier: 'catalog:'
+        version: 4.19.3
+      zod:
+        specifier: 3.25.67
+        version: 3.25.67
+
   packages/@n8n/ai-utilities:
     dependencies:
       '@langchain/classic':
@@ -1283,6 +1314,9 @@ importers:
       '@clack/prompts':
         specifier: ^0.11.0
         version: 0.11.0
+      '@n8n/ai-node-sdk':
+        specifier: workspace:*
+        version: link:../ai-node-sdk
       '@n8n/eslint-plugin-community-nodes':
         specifier: workspace:*
         version: link:../eslint-plugin-community-nodes
